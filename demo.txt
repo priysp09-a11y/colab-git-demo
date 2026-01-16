@@ -1,0 +1,2 @@
+Hello Git from Colab
+Learning Git is powerful
